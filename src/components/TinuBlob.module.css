@@ -1,0 +1,53 @@
+.blob {
+  width: min(64vw, 248px);
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.body {
+  fill: var(--tinu);
+  transition: fill 400ms ease;
+}
+
+.halo {
+  fill: var(--tinu-halo);
+  opacity: 1;
+  transition: opacity 400ms ease, fill 400ms ease;
+}
+
+.blob[data-state="idle"] .halo,
+.blob[data-state="error"] .halo {
+  opacity: 0.5;
+}
+
+.blob[data-state="error"] .body {
+  fill: var(--ink-3);
+}
+
+.blob[data-state="connecting"] .body {
+  animation: wait 1.4s ease-in-out infinite;
+}
+
+.eye {
+  fill: var(--tinu-ink);
+}
+
+.mouth {
+  fill: var(--tinu-ink);
+  stroke: var(--tinu-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+@keyframes wait {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blob[data-state="connecting"] .body {
+    animation: none;
+  }
+}

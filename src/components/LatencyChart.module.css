@@ -1,0 +1,198 @@
+.wrap {
+  position: relative;
+  margin-top: 24px;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.axis {
+  fill: var(--ink-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rowLabel {
+  fill: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.rowSub {
+  fill: var(--ink-2);
+  font-size: 12px;
+}
+
+.dot {
+  fill: var(--dot);
+  stroke: var(--bg);
+  stroke-width: 2;
+  opacity: 0.85;
+}
+
+.hit {
+  fill: transparent;
+  cursor: default;
+}
+
+.hit:focus-visible {
+  outline: none;
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+
+.median {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.medianLabel {
+  fill: var(--ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tip {
+  position: absolute;
+  transform: translate(-50%, calc(-100% - 12px));
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.key {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--ink-2);
+  font-size: 12.5px;
+}
+
+.keyDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--dot);
+}
+
+.keyTick {
+  width: 2.5px;
+  height: 14px;
+  margin-left: 10px;
+  border-radius: 2px;
+  background: var(--ink);
+}
+
+.breakdown {
+  margin: 26px 0 0;
+}
+
+.breakdownTitle {
+  font-weight: 700;
+  font-size: var(--step--1);
+  margin-bottom: 10px;
+}
+
+.bar {
+  display: flex;
+  gap: 2px;
+  height: 14px;
+}
+
+.seg {
+  flex-basis: 0;
+  border-radius: 2px;
+}
+
+.seg:first-child {
+  border-radius: 4px 2px 2px 4px;
+}
+
+.seg:last-child {
+  border-radius: 2px 4px 4px 2px;
+}
+
+.seg[data-part="stt"],
+.swatch[data-part="stt"] {
+  background: var(--seg-stt);
+}
+
+.seg[data-part="model"],
+.swatch[data-part="model"] {
+  background: var(--seg-model);
+}
+
+.seg[data-part="tts"],
+.swatch[data-part="tts"] {
+  background: var(--seg-tts);
+}
+
+.parts {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+
+.parts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.parts strong {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+
+.table th:first-child {
+  text-align: left;
+  font-weight: 400;
+}
+
+.table thead th {
+  color: var(--ink-2);
+  font-weight: 700;
+}

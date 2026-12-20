@@ -1,0 +1,164 @@
+.notebook {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+  max-width: 62ch;
+  padding-top: 6px;
+}
+
+.h2 {
+  font-size: var(--step-2);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.p {
+  color: var(--ink-2);
+}
+
+.small {
+  margin-top: 10px;
+  color: var(--ink-2);
+  font-size: var(--step--1);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 20px;
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--panel);
+}
+
+.segmented button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-weight: 700;
+  color: var(--ink-2);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.segmented button[aria-checked="true"] {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.segmented button:disabled:not([aria-checked="true"]) {
+  opacity: 0.5;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--step--1);
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.inline select {
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.empty {
+  margin-top: 24px;
+  padding: 28px 20px;
+  border: 1.5px dashed var(--line);
+  border-radius: 20px;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.labActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 14px;
+}
+
+.textBtn {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 700;
+  font-size: var(--step--1);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--ink-3);
+}
+
+.textBtn:hover {
+  text-decoration-color: currentColor;
+}
+
+.notes {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+
+.notes dt {
+  margin-top: 16px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--step-1);
+}
+
+.notes dt:first-child {
+  margin-top: 4px;
+}
+
+.notes dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.settings {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.settings summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 32px;
+}
+
+.keyField input {
+  width: 100%;
+  max-width: 360px;
+  margin-top: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

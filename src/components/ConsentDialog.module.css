@@ -1,0 +1,55 @@
+.dialog {
+  width: min(92vw, 440px);
+  padding: 28px 26px 22px;
+  border: 0;
+  border-radius: 28px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.dialog::backdrop {
+  background: rgb(20 16 44 / 0.55);
+}
+
+.title {
+  font-size: var(--step-2);
+}
+
+.points {
+  margin: 16px 0 24px;
+  padding-left: 1.1em;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink-2);
+}
+
+.points li::marker {
+  color: var(--tinu);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.primary {
+  border: 0;
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.secondary {
+  border: 1.5px solid var(--line);
+  background: transparent;
+}

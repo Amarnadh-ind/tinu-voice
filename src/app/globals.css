@@ -1,0 +1,128 @@
+/* Day takes TinyPal's white and lilac. Night light is a deep indigo room
+   with Tinu as the lamp: warm, low, and the only bright thing on screen. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #f6f3ff;
+  --panel-2: #ece6ff;
+  --ink: #1d1838;
+  --ink-2: #57517a;
+  --ink-3: #9e98bd;
+  --line: #e2dbf6;
+  --tinu: #a68bff;
+  --tinu-ink: #1d1838;
+  --tinu-halo: #e4dbff;
+  --action: #1d1838;
+  --on-action: #ffffff;
+  --focus: #6a4ce2;
+  --danger: #b3261e;
+  --danger-soft: #fbe9e7;
+  --seg-stt: #6a4ce2;
+  --seg-model: #f47230;
+  --seg-tts: #00b894;
+  --dot: #6a4ce2;
+
+  --font-display: "Gabarito", "Avenir Next", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  /* Major third scale from a 17px base. */
+  --step--1: 0.85rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.33rem;
+  --step-2: 1.66rem;
+  --step-3: 2.07rem;
+  --step-4: clamp(2.2rem, 4.5vw, 3.24rem);
+}
+
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --bg: #1f1c40;
+  --panel: #29255a;
+  --panel-2: #34306b;
+  --ink: #f4f0ff;
+  --ink-2: #c3bce6;
+  --ink-3: #7d76ad;
+  --line: #3e397a;
+  --tinu: #ffc94d;
+  --tinu-ink: #1f1c40;
+  --tinu-halo: #3b3680;
+  --action: #ffc94d;
+  --on-action: #1f1c40;
+  --focus: #ffc94d;
+  --danger: #ff9a8f;
+  --danger-soft: #4a2550;
+  --seg-stt: #9887ef;
+  --seg-model: #e76624;
+  --seg-tts: #00a888;
+  --dot: #ffc94d;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  transition: background-color 500ms ease, color 500ms ease;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.12;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
